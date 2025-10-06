@@ -1,0 +1,1 @@
+这是我的第一个GitHub项目，主要用于练习Git版本控制和GitHub仓库管理，同时作为VANGUARD任务的提交仓库。  
